@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T21:38:11Z",
- "games_per_hour": 16816,
+ "generated": "2026-11-28T21:39:52Z",
+ "games_per_hour": 16725,
  "jobs_running": 0,
  "active_games": 0,
  "accounts": [
@@ -20251,6 +20251,10 @@
   },
   {
    "t": "2026-11-28T21:38:11Z",
+   "games": 1052564
+  },
+  {
+   "t": "2026-11-28T21:39:52Z",
    "games": 1052564
   }
  ]
