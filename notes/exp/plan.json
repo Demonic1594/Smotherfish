@@ -1,0 +1,89 @@
+{
+ "exp": "grid86b",
+ "tc": "5+0.05",
+ "chunk": 50,
+ "runs": [
+  {
+   "name": "e2000_B",
+   "elo": 2000,
+   "games": 6000,
+   "seed": 116000,
+   "chunk": 50,
+   "opts": []
+  },
+  {
+   "name": "e2000_R80",
+   "elo": 2000,
+   "games": 6000,
+   "seed": 116000,
+   "chunk": 50,
+   "opts": [
+    "SmotherSeekRule50=80"
+   ]
+  },
+  {
+   "name": "e2000_R90",
+   "elo": 2000,
+   "games": 6000,
+   "seed": 116000,
+   "chunk": 50,
+   "opts": [
+    "SmotherSeekRule50=90"
+   ]
+  },
+  {
+   "name": "e2500_B",
+   "elo": 2500,
+   "games": 3000,
+   "seed": 116000,
+   "chunk": 50,
+   "opts": []
+  },
+  {
+   "name": "e2500_R80",
+   "elo": 2500,
+   "games": 3000,
+   "seed": 116000,
+   "chunk": 50,
+   "opts": [
+    "SmotherSeekRule50=80"
+   ]
+  },
+  {
+   "name": "e2500_R90",
+   "elo": 2500,
+   "games": 3000,
+   "seed": 116000,
+   "chunk": 50,
+   "opts": [
+    "SmotherSeekRule50=90"
+   ]
+  }
+ ],
+ "shard": [
+  [
+   300,
+   301,
+   302,
+   303,
+   304,
+   305,
+   306,
+   307,
+   308,
+   309,
+   310,
+   311,
+   312,
+   313,
+   314,
+   315,
+   316,
+   317,
+   318,
+   319
+  ],
+  340
+ ],
+ "max_parallel": 20
+}
