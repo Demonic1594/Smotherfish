@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-28T17:24:08Z",
- "games_per_hour": 21675,
- "jobs_running": 151,
- "active_games": 26200,
+ "generated": "2026-11-28T17:41:21Z",
+ "games_per_hour": 21346,
+ "jobs_running": 91,
+ "active_games": 15200,
  "accounts": [
   {
    "id": "main",
@@ -13,9 +13,9 @@
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
-    "status": "queued",
+    "status": "in_progress",
     "conclusion": null,
-    "updated": "2026-11-28T16:59:37Z"
+    "updated": "2026-11-28T17:39:10Z"
    }
   },
   {
@@ -23,27 +23,27 @@
    "share": 20,
    "running_runs": 4,
    "jobs": 20,
-   "active_games": 1000,
+   "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
-    "status": "queued",
+    "status": "in_progress",
     "conclusion": null,
-    "updated": "2026-11-28T17:00:08Z"
+    "updated": "2026-11-28T17:31:03Z"
    }
   },
   {
    "id": "97884e",
    "share": 20,
-   "running_runs": 4,
-   "jobs": 20,
-   "active_games": 1000,
+   "running_runs": 2,
+   "jobs": 17,
+   "active_games": 2000,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
-    "status": "queued",
+    "status": "in_progress",
     "conclusion": null,
-    "updated": "2026-11-28T17:00:12Z"
+    "updated": "2026-11-28T17:38:12Z"
    }
   },
   {
@@ -63,37 +63,37 @@
   {
    "id": "701ef3",
    "share": 20,
-   "running_runs": 3,
-   "jobs": 20,
+   "running_runs": 2,
+   "jobs": 15,
    "active_games": 2000,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
-    "status": "queued",
+    "status": "in_progress",
     "conclusion": null,
-    "updated": "2026-11-28T17:05:19Z"
+    "updated": "2026-11-28T17:35:27Z"
    }
   },
   {
    "id": "87fb66",
    "share": 20,
-   "running_runs": 4,
-   "jobs": 20,
+   "running_runs": 3,
+   "jobs": 16,
    "active_games": 1000,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
-    "status": "queued",
+    "status": "in_progress",
     "conclusion": null,
-    "updated": "2026-11-28T17:00:16Z"
+    "updated": "2026-11-28T17:40:58Z"
    }
   },
   {
    "id": "f0afe4",
    "share": 20,
    "running_runs": 1,
-   "jobs": 16,
-   "active_games": 2000,
+   "jobs": 2,
+   "active_games": 1000,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -106,8 +106,8 @@
    "id": "a8e399",
    "share": 20,
    "running_runs": 1,
-   "jobs": 17,
-   "active_games": 2000,
+   "jobs": 3,
+   "active_games": 1000,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -134,8 +134,8 @@
    "id": "d32e35",
    "share": 140,
    "running_runs": 1,
-   "jobs": 20,
-   "active_games": 14000,
+   "jobs": 0,
+   "active_games": 7000,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -161,9 +161,9 @@
   {
    "id": "7a213a",
    "share": 20,
-   "running_runs": 1,
+   "running_runs": 0,
    "jobs": 0,
-   "active_games": 1200,
+   "active_games": 200,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -177,7 +177,7 @@
    "share": 20,
    "running_runs": 0,
    "jobs": 0,
-   "active_games": 1000,
+   "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -216,6 +216,201 @@
   }
  ],
  "tests": [
+  {
+   "id": "grid87b",
+   "plan_sha": "5b8773caccd2cd8dac8da69eeea0c827cf20ad45",
+   "parts": [
+    "grid87b"
+   ],
+   "created": "2026-11-28T17:40:52Z",
+   "tc": [
+    "5+0.05"
+   ],
+   "opponents": [
+    {
+     "key": "m3",
+     "name": "m3"
+    }
+   ],
+   "planned": 14000,
+   "delivered": 13000,
+   "state": "running",
+   "arms": [
+    {
+     "arm": "1100",
+     "opts": [],
+     "cells": {
+      "m3": {
+       "games": 1000,
+       "w": 1000,
+       "d": 0,
+       "l": 0,
+       "knight": 36,
+       "full": 42,
+       "planned": 2000
+      }
+     }
+    },
+    {
+     "arm": "1300",
+     "opts": [],
+     "cells": {
+      "m3": {
+       "games": 2000,
+       "w": 1999,
+       "d": 0,
+       "l": 1,
+       "knight": 69,
+       "full": 71,
+       "planned": 2000
+      }
+     }
+    },
+    {
+     "arm": "1500",
+     "opts": [],
+     "cells": {
+      "m3": {
+       "games": 2000,
+       "w": 2000,
+       "d": 0,
+       "l": 0,
+       "knight": 50,
+       "full": 55,
+       "planned": 2000
+      }
+     }
+    },
+    {
+     "arm": "1700",
+     "opts": [],
+     "cells": {
+      "m3": {
+       "games": 2000,
+       "w": 1998,
+       "d": 2,
+       "l": 0,
+       "knight": 54,
+       "full": 57,
+       "planned": 2000
+      }
+     }
+    },
+    {
+     "arm": "1900",
+     "opts": [],
+     "cells": {
+      "m3": {
+       "games": 2000,
+       "w": 1998,
+       "d": 2,
+       "l": 0,
+       "knight": 48,
+       "full": 48,
+       "planned": 2000
+      }
+     }
+    },
+    {
+     "arm": "2100",
+     "opts": [],
+     "cells": {
+      "m3": {
+       "games": 2000,
+       "w": 1997,
+       "d": 3,
+       "l": 0,
+       "knight": 36,
+       "full": 40,
+       "planned": 2000
+      }
+     }
+    },
+    {
+     "arm": "2300",
+     "opts": [],
+     "cells": {
+      "m3": {
+       "games": 2000,
+       "w": 1999,
+       "d": 1,
+       "l": 0,
+       "knight": 42,
+       "full": 45,
+       "planned": 2000
+      }
+     }
+    }
+   ],
+   "accounts": [
+    {
+     "id": "701ef3",
+     "expected": 1000,
+     "delivered": 1000,
+     "copied": true
+    },
+    {
+     "id": "7a213a",
+     "expected": 0,
+     "delivered": 0,
+     "copied": true
+    },
+    {
+     "id": "87fb66",
+     "expected": 1000,
+     "delivered": 1000,
+     "copied": true
+    },
+    {
+     "id": "8e9ce5",
+     "expected": 0,
+     "delivered": 0,
+     "copied": true
+    },
+    {
+     "id": "97884e",
+     "expected": 1000,
+     "delivered": 1000,
+     "copied": true
+    },
+    {
+     "id": "a8e399",
+     "expected": 1000,
+     "delivered": 1000,
+     "copied": true
+    },
+    {
+     "id": "acf111",
+     "expected": 0,
+     "delivered": 0,
+     "copied": true
+    },
+    {
+     "id": "af5be9",
+     "expected": 1000,
+     "delivered": 0,
+     "copied": true
+    },
+    {
+     "id": "d32e35",
+     "expected": 7000,
+     "delivered": 7000,
+     "copied": true
+    },
+    {
+     "id": "f0afe4",
+     "expected": 1000,
+     "delivered": 1000,
+     "copied": true
+    },
+    {
+     "id": "own",
+     "expected": 1000,
+     "delivered": 1000,
+     "copied": true
+    }
+   ]
+  },
   {
    "id": "grid87",
    "plan_sha": "a58385aad43d11cd1b64c530cded7f6a3246502d",
@@ -261,8 +456,8 @@
     }
    ],
    "planned": 16000,
-   "delivered": 15000,
-   "state": "running",
+   "delivered": 16000,
+   "state": "finished",
    "arms": [
     {
      "arm": "",
@@ -286,7 +481,7 @@
     {
      "id": "87fb66",
      "expected": 1000,
-     "delivered": 0,
+     "delivered": 1000,
      "copied": true
     },
     {
@@ -753,7 +948,7 @@
     }
    ],
    "planned": 5000,
-   "delivered": 0,
+   "delivered": 2000,
    "state": "running",
    "arms": [
     {
@@ -791,178 +986,13 @@
      "opts": [],
      "cells": {
       "m1": {
-       "games": 0,
-       "w": 0,
-       "d": 0,
-       "l": 0,
-       "knight": 0,
-       "full": 0,
-       "planned": 1000
-      }
-     }
-    },
-    {
-     "arm": "1700",
-     "opts": [],
-     "cells": {
-      "m1": {
-       "games": 0,
-       "w": 0,
-       "d": 0,
-       "l": 0,
-       "knight": 0,
-       "full": 0,
-       "planned": 1000
-      }
-     }
-    },
-    {
-     "arm": "1900",
-     "opts": [],
-     "cells": {
-      "m1": {
-       "games": 0,
-       "w": 0,
-       "d": 0,
-       "l": 0,
-       "knight": 0,
-       "full": 0,
-       "planned": 1000
-      }
-     }
-    }
-   ],
-   "accounts": [
-    {
-     "id": "701ef3",
-     "expected": 1000,
-     "delivered": 0,
-     "copied": true
-    },
-    {
-     "id": "7a213a",
-     "expected": 0,
-     "delivered": 0,
-     "copied": true
-    },
-    {
-     "id": "87fb66",
-     "expected": 1000,
-     "delivered": 0,
-     "copied": true
-    },
-    {
-     "id": "8e9ce5",
-     "expected": 0,
-     "delivered": 0,
-     "copied": true
-    },
-    {
-     "id": "97884e",
-     "expected": 1000,
-     "delivered": 0,
-     "copied": true
-    },
-    {
-     "id": "a8e399",
-     "expected": 0,
-     "delivered": 0,
-     "copied": true
-    },
-    {
-     "id": "acf111",
-     "expected": 0,
-     "delivered": 0,
-     "copied": true
-    },
-    {
-     "id": "af5be9",
-     "expected": 1000,
-     "delivered": 0,
-     "copied": true
-    },
-    {
-     "id": "d32e35",
-     "expected": 0,
-     "delivered": 0,
-     "copied": true
-    },
-    {
-     "id": "f0afe4",
-     "expected": 0,
-     "delivered": 0,
-     "copied": true
-    },
-    {
-     "id": "own",
-     "expected": 1000,
-     "delivered": 0,
-     "copied": true
-    }
-   ]
-  },
-  {
-   "id": "grid87b",
-   "plan_sha": "e9ee8772d8023b9a4c70a5bb28263220a27211d7",
-   "parts": [
-    "grid87b"
-   ],
-   "created": "2026-11-28T16:54:51Z",
-   "tc": [
-    "5+0.05"
-   ],
-   "opponents": [
-    {
-     "key": "m3",
-     "name": "m3"
-    }
-   ],
-   "planned": 14000,
-   "delivered": 11000,
-   "state": "running",
-   "arms": [
-    {
-     "arm": "1100",
-     "opts": [],
-     "cells": {
-      "m3": {
-       "games": 0,
-       "w": 0,
-       "d": 0,
-       "l": 0,
-       "knight": 0,
-       "full": 0,
-       "planned": 2000
-      }
-     }
-    },
-    {
-     "arm": "1300",
-     "opts": [],
-     "cells": {
-      "m3": {
        "games": 1000,
        "w": 1000,
        "d": 0,
        "l": 0,
-       "knight": 37,
-       "full": 39,
-       "planned": 2000
-      }
-     }
-    },
-    {
-     "arm": "1500",
-     "opts": [],
-     "cells": {
-      "m3": {
-       "games": 2000,
-       "w": 2000,
-       "d": 0,
-       "l": 0,
-       "knight": 50,
-       "full": 55,
-       "planned": 2000
+       "knight": 6,
+       "full": 7,
+       "planned": 1000
       }
      }
     },
@@ -970,14 +1000,14 @@
      "arm": "1700",
      "opts": [],
      "cells": {
-      "m3": {
-       "games": 2000,
-       "w": 1998,
-       "d": 2,
+      "m1": {
+       "games": 1000,
+       "w": 1000,
+       "d": 0,
        "l": 0,
-       "knight": 54,
-       "full": 57,
-       "planned": 2000
+       "knight": 13,
+       "full": 14,
+       "planned": 1000
       }
      }
     },
@@ -985,44 +1015,14 @@
      "arm": "1900",
      "opts": [],
      "cells": {
-      "m3": {
-       "games": 2000,
-       "w": 1998,
-       "d": 2,
+      "m1": {
+       "games": 0,
+       "w": 0,
+       "d": 0,
        "l": 0,
-       "knight": 48,
-       "full": 48,
-       "planned": 2000
-      }
-     }
-    },
-    {
-     "arm": "2100",
-     "opts": [],
-     "cells": {
-      "m3": {
-       "games": 2000,
-       "w": 1997,
-       "d": 3,
-       "l": 0,
-       "knight": 36,
-       "full": 40,
-       "planned": 2000
-      }
-     }
-    },
-    {
-     "arm": "2300",
-     "opts": [],
-     "cells": {
-      "m3": {
-       "games": 2000,
-       "w": 1999,
-       "d": 1,
-       "l": 0,
-       "knight": 42,
-       "full": 45,
-       "planned": 2000
+       "knight": 0,
+       "full": 0,
+       "planned": 1000
       }
      }
     }
@@ -1043,7 +1043,7 @@
     {
      "id": "87fb66",
      "expected": 1000,
-     "delivered": 1000,
+     "delivered": 0,
      "copied": true
     },
     {
@@ -1055,13 +1055,13 @@
     {
      "id": "97884e",
      "expected": 1000,
-     "delivered": 0,
+     "delivered": 1000,
      "copied": true
     },
     {
      "id": "a8e399",
-     "expected": 1000,
-     "delivered": 1000,
+     "expected": 0,
+     "delivered": 0,
      "copied": true
     },
     {
@@ -1078,14 +1078,14 @@
     },
     {
      "id": "d32e35",
-     "expected": 7000,
-     "delivered": 7000,
+     "expected": 0,
+     "delivered": 0,
      "copied": true
     },
     {
      "id": "f0afe4",
-     "expected": 1000,
-     "delivered": 1000,
+     "expected": 0,
+     "delivered": 0,
      "copied": true
     },
     {
@@ -20240,6 +20240,10 @@
   {
    "t": "2026-11-28T17:24:08Z",
    "games": 1040260
+  },
+  {
+   "t": "2026-11-28T17:41:21Z",
+   "games": 1045260
   }
  ]
 }
