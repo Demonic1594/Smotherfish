@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-28T18:07:54Z",
- "games_per_hour": 20799,
- "jobs_running": 1,
- "active_games": 2375,
+ "generated": "2026-11-28T21:38:11Z",
+ "games_per_hour": 16816,
+ "jobs_running": 0,
+ "active_games": 0,
  "accounts": [
   {
    "id": "main",
    "share": 20,
    "running_runs": 0,
    "jobs": 0,
-   "active_games": 159,
+   "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -21,9 +21,9 @@
   {
    "id": "af5be9",
    "share": 20,
-   "running_runs": 1,
+   "running_runs": 0,
    "jobs": 0,
-   "active_games": 120,
+   "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -35,8 +35,8 @@
   {
    "id": "97884e",
    "share": 20,
-   "running_runs": 1,
-   "jobs": 1,
+   "running_runs": 0,
+   "jobs": 0,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
@@ -65,7 +65,7 @@
    "share": 20,
    "running_runs": 0,
    "jobs": 0,
-   "active_games": 99,
+   "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -79,7 +79,7 @@
    "share": 20,
    "running_runs": 0,
    "jobs": 0,
-   "active_games": 140,
+   "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -93,7 +93,7 @@
    "share": 20,
    "running_runs": 0,
    "jobs": 0,
-   "active_games": 160,
+   "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -107,7 +107,7 @@
    "share": 20,
    "running_runs": 0,
    "jobs": 0,
-   "active_games": 170,
+   "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -135,7 +135,7 @@
    "share": 140,
    "running_runs": 0,
    "jobs": 0,
-   "active_games": 1327,
+   "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -163,7 +163,7 @@
    "share": 20,
    "running_runs": 0,
    "jobs": 0,
-   "active_games": 200,
+   "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
@@ -265,8 +265,8 @@
     }
    ],
    "planned": 3000,
-   "delivered": 2375,
-   "state": "running",
+   "delivered": 2504,
+   "state": "finished-partial",
    "arms": [
     {
      "arm": "",
@@ -407,7 +407,7 @@
     {
      "id": "97884e",
      "expected": 200,
-     "delivered": 0,
+     "delivered": 129,
      "copied": true
     },
     {
@@ -20206,14 +20206,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-28T13:58:44Z",
-   "games": 966060
-  },
-  {
-   "t": "2026-11-28T14:02:05Z",
-   "games": 966060
-  },
-  {
    "t": "2026-11-28T16:29:32Z",
    "games": 966060
   },
@@ -20256,6 +20248,10 @@
   {
    "t": "2026-11-28T18:07:54Z",
    "games": 1052435
+  },
+  {
+   "t": "2026-11-28T21:38:11Z",
+   "games": 1052564
   }
  ]
 }
