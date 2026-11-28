@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-28T17:00:32Z",
- "games_per_hour": 8379,
- "jobs_running": 283,
- "active_games": 0,
+ "generated": "2026-11-28T17:03:54Z",
+ "games_per_hour": 8471,
+ "jobs_running": 249,
+ "active_games": 1000,
  "accounts": [
   {
    "id": "main",
    "share": 20,
    "running_runs": 2,
-   "jobs": 10,
+   "jobs": 15,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
@@ -36,7 +36,7 @@
    "id": "97884e",
    "share": 20,
    "running_runs": 5,
-   "jobs": 20,
+   "jobs": 17,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
@@ -69,16 +69,16 @@
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
-    "status": "queued",
+    "status": "in_progress",
     "conclusion": null,
-    "updated": "2026-11-28T16:56:16Z"
+    "updated": "2026-11-28T17:00:46Z"
    }
   },
   {
    "id": "87fb66",
    "share": 20,
    "running_runs": 5,
-   "jobs": 20,
+   "jobs": 19,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
@@ -133,15 +133,15 @@
   {
    "id": "d32e35",
    "share": 140,
-   "running_runs": 5,
-   "jobs": 133,
+   "running_runs": 3,
+   "jobs": 98,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
-    "status": "queued",
-    "conclusion": null,
-    "updated": "2026-11-28T16:57:21Z"
+    "status": "completed",
+    "conclusion": "failure",
+    "updated": "2026-11-28T17:01:22Z"
    }
   },
   {
@@ -162,7 +162,7 @@
    "id": "7a213a",
    "share": 20,
    "running_runs": 2,
-   "jobs": 19,
+   "jobs": 20,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
@@ -175,15 +175,15 @@
   {
    "id": "acf111",
    "share": 20,
-   "running_runs": 5,
-   "jobs": 1,
-   "active_games": 0,
+   "running_runs": 0,
+   "jobs": 0,
+   "active_games": 1000,
    "last": {
     "workflow": "Smother experiment",
     "exp": "grid88c",
-    "status": "queued",
-    "conclusion": null,
-    "updated": "2026-11-28T16:57:10Z"
+    "status": "completed",
+    "conclusion": "failure",
+    "updated": "2026-11-28T17:01:09Z"
    }
   },
   {
@@ -1018,7 +1018,7 @@
     }
    ],
    "planned": 16000,
-   "delivered": 0,
+   "delivered": 1000,
    "state": "running",
    "arms": [
     {
@@ -1067,7 +1067,7 @@
     {
      "id": "acf111",
      "expected": 1000,
-     "delivered": 0,
+     "delivered": 1000,
      "copied": true
     },
     {
@@ -20236,6 +20236,10 @@
   {
    "t": "2026-11-28T17:00:32Z",
    "games": 1014060
+  },
+  {
+   "t": "2026-11-28T17:03:54Z",
+   "games": 1015060
   }
  ]
 }
