@@ -1,49 +1,49 @@
 {
- "generated": "2026-11-28T16:29:32Z",
- "games_per_hour": 9419,
- "jobs_running": 1,
+ "generated": "2026-11-28T16:30:49Z",
+ "games_per_hour": 9384,
+ "jobs_running": 342,
  "active_games": 0,
  "accounts": [
   {
    "id": "main",
    "share": 20,
-   "running_runs": 1,
-   "jobs": 1,
+   "running_runs": 2,
+   "jobs": 19,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
-    "exp": "grid86",
+    "exp": "grid86b",
     "status": "in_progress",
     "conclusion": null,
-    "updated": "2026-11-28T16:29:30Z"
+    "updated": "2026-11-28T16:29:41Z"
    }
   },
   {
    "id": "af5be9",
    "share": 20,
-   "running_runs": 0,
-   "jobs": 0,
+   "running_runs": 2,
+   "jobs": 20,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
-    "exp": "grid85b",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T11:11:21Z"
+    "exp": "grid86b",
+    "status": "in_progress",
+    "conclusion": null,
+    "updated": "2026-11-28T16:30:26Z"
    }
   },
   {
    "id": "97884e",
    "share": 20,
-   "running_runs": 0,
-   "jobs": 0,
+   "running_runs": 2,
+   "jobs": 20,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
-    "exp": "grid85b",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T11:07:24Z"
+    "exp": "grid86b",
+    "status": "in_progress",
+    "conclusion": null,
+    "updated": "2026-11-28T16:29:55Z"
    }
   },
   {
@@ -63,57 +63,57 @@
   {
    "id": "701ef3",
    "share": 20,
-   "running_runs": 0,
-   "jobs": 0,
+   "running_runs": 2,
+   "jobs": 20,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
-    "exp": "grid85b",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T11:11:45Z"
+    "exp": "grid86b",
+    "status": "in_progress",
+    "conclusion": null,
+    "updated": "2026-11-28T16:30:03Z"
    }
   },
   {
    "id": "87fb66",
    "share": 20,
-   "running_runs": 0,
-   "jobs": 0,
+   "running_runs": 2,
+   "jobs": 20,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
-    "exp": "grid85b",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T11:07:25Z"
+    "exp": "grid86b",
+    "status": "in_progress",
+    "conclusion": null,
+    "updated": "2026-11-28T16:30:00Z"
    }
   },
   {
    "id": "f0afe4",
    "share": 20,
-   "running_runs": 0,
-   "jobs": 0,
+   "running_runs": 2,
+   "jobs": 20,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
-    "exp": "grid85b",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T11:07:33Z"
+    "exp": "grid86b",
+    "status": "in_progress",
+    "conclusion": null,
+    "updated": "2026-11-28T16:30:13Z"
    }
   },
   {
    "id": "a8e399",
    "share": 20,
-   "running_runs": 0,
-   "jobs": 0,
+   "running_runs": 2,
+   "jobs": 20,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
-    "exp": "grid85b",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T11:07:39Z"
+    "exp": "grid86b",
+    "status": "in_progress",
+    "conclusion": null,
+    "updated": "2026-11-28T16:30:14Z"
    }
   },
   {
@@ -133,15 +133,15 @@
   {
    "id": "d32e35",
    "share": 140,
-   "running_runs": 0,
-   "jobs": 0,
+   "running_runs": 2,
+   "jobs": 143,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
-    "exp": "grid85b",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T11:07:54Z"
+    "exp": "grid86b",
+    "status": "in_progress",
+    "conclusion": null,
+    "updated": "2026-11-28T16:30:17Z"
    }
   },
   {
@@ -161,29 +161,29 @@
   {
    "id": "7a213a",
    "share": 20,
-   "running_runs": 0,
-   "jobs": 0,
+   "running_runs": 2,
+   "jobs": 20,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
-    "exp": "grid85b",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T11:02:59Z"
+    "exp": "grid86b",
+    "status": "in_progress",
+    "conclusion": null,
+    "updated": "2026-11-28T16:30:41Z"
    }
   },
   {
    "id": "acf111",
    "share": 20,
-   "running_runs": 0,
-   "jobs": 0,
+   "running_runs": 2,
+   "jobs": 20,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
-    "exp": "grid85b",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T11:02:22Z"
+    "exp": "grid86b",
+    "status": "in_progress",
+    "conclusion": null,
+    "updated": "2026-11-28T16:30:20Z"
    }
   },
   {
@@ -203,15 +203,15 @@
   {
    "id": "8e9ce5",
    "share": 20,
-   "running_runs": 0,
-   "jobs": 0,
+   "running_runs": 2,
+   "jobs": 20,
    "active_games": 0,
    "last": {
     "workflow": "Smother experiment",
-    "exp": "grid85b",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T11:03:56Z"
+    "exp": "grid86b",
+    "status": "in_progress",
+    "conclusion": null,
+    "updated": "2026-11-28T16:30:15Z"
    }
   }
  ],
@@ -328,7 +328,7 @@
      "id": "7a213a",
      "expected": 1000,
      "delivered": 0,
-     "copied": false
+     "copied": true
     },
     {
      "id": "87fb66",
@@ -19339,6 +19339,10 @@
   },
   {
    "t": "2026-11-28T16:29:32Z",
+   "games": 966060
+  },
+  {
+   "t": "2026-11-28T16:30:49Z",
    "games": 966060
   }
  ]
