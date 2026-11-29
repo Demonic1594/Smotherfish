@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:04:19Z",
+ "generated": "2026-11-29T19:08:27Z",
  "games_per_hour": null,
  "jobs_running": 0,
  "active_games": 0,
@@ -10,13 +10,7 @@
    "running_runs": 0,
    "jobs": 0,
    "active_games": 0,
-   "last": {
-    "workflow": "Smother experiment",
-    "exp": "grid88c",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T17:58:49Z"
-   }
+   "last": null
   },
   {
    "id": "af5be9",
@@ -20152,11 +20146,7 @@
  ],
  "history": [
   {
-   "t": "2026-11-29T11:01:59Z",
-   "games": 1052564
-  },
-  {
-   "t": "2026-11-29T11:04:19Z",
+   "t": "2026-11-29T19:08:27Z",
    "games": 1052564
   }
  ]
