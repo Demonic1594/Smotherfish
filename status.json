@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T02:41:08Z",
- "games_per_hour": 0,
+ "generated": "2026-11-29T11:01:59Z",
+ "games_per_hour": null,
  "jobs_running": 0,
  "active_games": 0,
  "accounts": [
@@ -24,13 +24,7 @@
    "running_runs": 0,
    "jobs": 0,
    "active_games": 0,
-   "last": {
-    "workflow": "Smother experiment",
-    "exp": "grid88c",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T17:51:50Z"
-   }
+   "last": null
   },
   {
    "id": "97884e",
@@ -38,13 +32,7 @@
    "running_runs": 0,
    "jobs": 0,
    "active_games": 0,
-   "last": {
-    "workflow": "Smother experiment",
-    "exp": "grid88c",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T18:00:21Z"
-   }
+   "last": null
   },
   {
    "id": "0cf451",
@@ -66,13 +54,7 @@
    "running_runs": 0,
    "jobs": 0,
    "active_games": 0,
-   "last": {
-    "workflow": "Smother experiment",
-    "exp": "grid88c",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T17:53:10Z"
-   }
+   "last": null
   },
   {
    "id": "87fb66",
@@ -80,13 +62,7 @@
    "running_runs": 0,
    "jobs": 0,
    "active_games": 0,
-   "last": {
-    "workflow": "Smother experiment",
-    "exp": "grid88c",
-    "status": "completed",
-    "conclusion": "success",
-    "updated": "2026-11-28T17:58:53Z"
-   }
+   "last": null
   },
   {
    "id": "f0afe4",
@@ -94,13 +70,7 @@
    "running_runs": 0,
    "jobs": 0,
    "active_games": 0,
-   "last": {
-    "workflow": "Smother experiment",
-    "exp": "grid88c",
-    "status": "completed",
-    "conclusion": "failure",
-    "updated": "2026-11-28T17:00:30Z"
-   }
+   "last": null
   },
   {
    "id": "a8e399",
@@ -108,13 +78,7 @@
    "running_runs": 0,
    "jobs": 0,
    "active_games": 0,
-   "last": {
-    "workflow": "Smother experiment",
-    "exp": "grid88c",
-    "status": "completed",
-    "conclusion": "failure",
-    "updated": "2026-11-28T17:00:19Z"
-   }
+   "last": null
   },
   {
    "id": "f2d74f",
@@ -164,13 +128,7 @@
    "running_runs": 0,
    "jobs": 0,
    "active_games": 0,
-   "last": {
-    "workflow": "Smother experiment",
-    "exp": "grid88c",
-    "status": "completed",
-    "conclusion": "failure",
-    "updated": "2026-11-28T16:57:45Z"
-   }
+   "last": null
   },
   {
    "id": "acf111",
@@ -178,13 +136,7 @@
    "running_runs": 0,
    "jobs": 0,
    "active_games": 0,
-   "last": {
-    "workflow": "Smother experiment",
-    "exp": "grid88c",
-    "status": "completed",
-    "conclusion": "failure",
-    "updated": "2026-11-28T17:01:09Z"
-   }
+   "last": null
   },
   {
    "id": "dc665d",
@@ -206,13 +158,7 @@
    "running_runs": 0,
    "jobs": 0,
    "active_games": 0,
-   "last": {
-    "workflow": "Smother experiment",
-    "exp": "grid88c",
-    "status": "completed",
-    "conclusion": "failure",
-    "updated": "2026-11-28T16:57:35Z"
-   }
+   "last": null
   }
  ],
  "tests": [
@@ -20206,19 +20152,7 @@
  ],
  "history": [
   {
-   "t": "2026-11-28T21:38:11Z",
-   "games": 1052564
-  },
-  {
-   "t": "2026-11-28T21:39:52Z",
-   "games": 1052564
-  },
-  {
-   "t": "2026-11-29T02:39:52Z",
-   "games": 1052564
-  },
-  {
-   "t": "2026-11-29T02:41:08Z",
+   "t": "2026-11-29T11:01:59Z",
    "games": 1052564
   }
  ]
