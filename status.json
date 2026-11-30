@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T10:29:53Z",
+ "generated": "2026-11-30T23:36:09Z",
  "games_per_hour": null,
  "jobs_running": 0,
  "active_games": 0,
@@ -13398,41 +13398,6 @@
    ]
   },
   {
-   "id": "conc360c",
-   "plan_sha": "c6c83d3e5915117786b667ea508a0f47cf3fd4b8",
-   "parts": [
-    "conc360c"
-   ],
-   "created": "2026-11-24T09:34:41Z",
-   "tc": [
-    "5+0.05"
-   ],
-   "opponents": [
-    {
-     "key": "probe",
-     "name": "probe"
-    }
-   ],
-   "planned": 500,
-   "delivered": 48,
-   "state": "finished-partial",
-   "arms": [
-    {
-     "arm": "",
-     "opts": [],
-     "cells": {}
-    }
-   ],
-   "accounts": [
-    {
-     "id": "d32e35",
-     "expected": 500,
-     "delivered": 48,
-     "copied": true
-    }
-   ]
-  },
-  {
    "id": "grid44",
    "plan_sha": "cf144a7e9dd13073d3be98487f00cd923b37c7f6",
    "parts": [
@@ -20140,12 +20105,8 @@
  ],
  "history": [
   {
-   "t": "2026-11-30T10:25:43Z",
-   "games": 1052564
-  },
-  {
-   "t": "2026-11-30T10:29:53Z",
-   "games": 1052564
+   "t": "2026-11-30T23:36:09Z",
+   "games": 1052516
   }
  ]
 }
