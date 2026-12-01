@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:37:54Z",
+ "generated": "2026-12-01T12:17:44Z",
  "games_per_hour": null,
  "jobs_running": 0,
  "active_games": 0,
@@ -90,7 +90,7 @@
   },
   {
    "id": "d32e35",
-   "share": 166,
+   "share": 20,
    "running_runs": 0,
    "jobs": 0,
    "active_games": 0,
@@ -20105,11 +20105,7 @@
  ],
  "history": [
   {
-   "t": "2026-11-30T23:36:09Z",
-   "games": 1052516
-  },
-  {
-   "t": "2026-11-30T23:37:54Z",
+   "t": "2026-12-01T12:17:44Z",
    "games": 1052516
   }
  ]
